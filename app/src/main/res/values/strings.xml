@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Ecommerce</string>
+    <string name="name_user">Paola Sabogal</string>
+    <string name="mensaje_home">Inicia una nueva aventura con NombreDeLaApp y descubre una nueva forma de ver el mundo</string>
+    <string name="comienza">Comienza</string>
+    <string name="registrate">Regístrate</string>
+    <string name="mensaje_login">La aventura esté por iniciar, por favor inicia sesión</string>
+    <string name="ingresar">Ingresar</string>
+    <string name="recupera_tu_contrasena">Recupera Tu Contraseña</string>
+    <string name="ingresa_con_google">Ingresa con Google</string>
+    <string name="no_tienes_cuenta">No tienes cuenta?</string>
+    <string name="nombres">Nombres</string>
+    <string name="apellidos">Apellidos</string>
+    <string name="nombre">Nombre</string>
+    <string name="mensaje_registro">Para iniciar tu aventura Regístrate</string>
+    <string name="correo_electronico">Correo Electrónico</string>
+    <string name="telefono">Teléfono</string>
+    <string name="contrasena">Contraseña</string>
+    <string name="repetir_contrasena">Repetir Contraseña</string>
+    <string name="terminos_condiciones">Acpeto los términos y condiciones</string>
+    <string name="ya_tienes_cuenta">Ya tienes cuenta?</string>
+    <string name="iniciar_sesion">Inicia Sesión</string>
+    <string name="registrarse">Registrarse</string>
+</resources>
